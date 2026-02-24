@@ -6,8 +6,8 @@ A modern, responsive personal portfolio website built using HTML, CSS, and JavaS
 
 ## 🚀 Live Demo
 
-🔗 Live Website: (Add your deployed link here)  
-📂 GitHub Repository: (Add your GitHub repo link here)
+🔗 Live Website: file:///C:/Users/bhavy/OneDrive/Documents/FutureInterns/Portfolio/index.html#contact  
+📂 GitHub Repository: https://github.com/Bhavya1389p/FUTURE_FS_01
 
 ---
 
@@ -62,7 +62,7 @@ Portfolio/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Bhavya_Thogiti/Portfolio.git
+git clone https://github.com/Bhavya1389p/Portfolio.git
 ```
 
 2. Navigate to the project folder:
@@ -100,7 +100,7 @@ You can deploy this project using:
 **Bhavya**  
 Aspiring Full Stack Developer  
 
-📧 Email: your-email@example.com  
+📧 Email: bhavya.thogiti035@gmail.com  
 🔗 LinkedIn: https://linkedin.com/in/bhavya-thogiti 
 🐙 GitHub: https://github.com/account
 
